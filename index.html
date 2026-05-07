@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fernando Ott Wolinger Marcondes | Portfólio</title>
+  <!-- Google Fonts: Bebas Neue para títulos, Jost para corpo -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light-theme">
+
+  <!-- ============================================================
+       HEADER / NAVEGAÇÃO FIXA
+       ============================================================ -->
+  <header id="header">
+    <div class="header-inner">
+      <!-- Logo / Nome reduzido -->
+      <a href="#sobre" class="logo">FOW<span>.</span></a>
+
+      <!-- Menu principal -->
+      <nav id="main-nav">
+        <a href="#sobre" class="nav-link">Sobre Mim</a>
+        <a href="#formacao" class="nav-link">Formação</a>
+        <a href="#portfolio" class="nav-link">Portfólio</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <!-- Botão tema + hambúrguer -->
+      <div class="header-actions">
+        <!-- Botão alternar tema claro/escuro -->
+        <button id="theme-toggle" aria-label="Alternar tema" title="Alternar tema">
+          <span id="theme-icon">🌙</span>
+        </button>
+        <!-- Botão hambúrguer para mobile -->
+        <button id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu mobile (aparece/desaparece via JS) -->
+    <nav id="mobile-nav" aria-hidden="true">
+      <a href="#sobre" class="nav-link-mobile">Sobre Mim</a>
+      <a href="#formacao" class="nav-link-mobile">Formação</a>
+      <a href="#portfolio" class="nav-link-mobile">Portfólio</a>
+      <a href="#contato" class="nav-link-mobile">Contato</a>
+    </nav>
+  </header>
+
+  <!-- ============================================================
+       HERO BANNER
+       ============================================================ -->
+  <section id="hero" aria-label="Apresentação">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Bem-vindo ao meu portfólio</p>
+      <h1 class="hero-name">Fernando<br /><span>Ott Wolinger</span><br />Marcondes</h1>
+      <p class="hero-desc">
+        Apaixonado por aventura, tecnologia e pela vida ao ar livre.
+        Profissional em constante crescimento, com experiência em solda industrial,
+        mecânica e extensão rural.
+      </p>
+      <a href="#sobre" class="btn-hero">Conheça mais ↓</a>
+    </div>
+    <!-- Decoração geométrica -->
+    <div class="hero-geo geo1"></div>
+    <div class="hero-geo geo2"></div>
+    <div class="hero-geo geo3"></div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO 1 — SOBRE MIM
+       ============================================================ -->
+  <section id="sobre" aria-label="Sobre mim">
+    <div class="section-container">
+      <div class="section-label">01</div>
+      <h2 class="section-title">Sobre Mim</h2>
+
+      <div class="about-grid">
+        <!-- Avatar / ícone visual -->
+        <div class="about-avatar">
+          <div class="avatar-ring"></div>
+          <div class="avatar-initials">FOW</div>
+        </div>
+
+        <!-- Texto -->
+        <div class="about-text">
+          <p class="about-intro">
+            Olá! Meu nome é <strong>Fernando Ott Wolinger Marcondes</strong>. Sou uma
+            pessoa movida pela curiosidade, pelo desafio e pelo contato com a natureza.
+            Combinando habilidades técnicas com uma mentalidade exploratória, busco sempre
+            entregar o melhor — seja no trabalho ou nas trilhas da vida.
+          </p>
+          <p>
+            Tenho fluência em <strong>inglês e português</strong>, o que me permite
+            colaborar em projetos nacionais e internacionais com facilidade. Gosto de
+            aprender continuamente e de me desafiar em novas áreas.
+               <br>                 
+             Meus Hobbies são      
+          </p>
+
+          <!-- Hobbies em cards -->
+          <div class="hobbies-grid">
+            <div class="hobby-card">
+              <span class="hobby-icon">🛶</span>
+              <span>Caiaque</span>
+            </div>
+            <div class="hobby-card">
+              <span class="hobby-icon">🥾</span>
+              <span>Trilhas</span>
+            </div>
+            <div class="hobby-card">
+              <span class="hobby-icon">💦</span>
+              <span>Cachoeiras</span>
+            </div>
+            <div class="hobby-card">
+              <span class="hobby-icon">🎮</span>
+              <span>Videogame</span>
+            </div>
+            <div class="hobby-card">
+              <span class="hobby-icon">🚗</span>
+              <span>Carros</span>
+            </div>
+            <div class="hobby-card">
+              <span class="hobby-icon">✈️</span>
+              <span>Viajar</span>
+            </div>
+            <div class="hobby-card">
+              <span class="hobby-icon">⛺</span>
+              <span>Acampar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO 2 — FORMAÇÃO
+       ============================================================ -->
+  <section id="formacao" aria-label="Formação">
+    <div class="section-container">
+      <div class="section-label">02</div>
+      <h2 class="section-title">Formação</h2>
+
+      <div class="formation-grid">
+
+        <!-- Educação -->
+        <div class="formation-block">
+          <h3 class="block-title"><span class="block-icon">🎓</span> Educação</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4> Tecnologia em Ciência de Dados </h4>
+                <p>.</p>
+                <span class="timeline-tag">Em andamento</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cursos -->
+        <div class="formation-block">
+          <h3 class="block-title"><span class="block-icon">🔧</span> Cursos Técnicos</h3>
+          <div class="course-list">
+            <div class="course-item">
+              <span class="course-icon">⚙️</span>
+              <div>
+                <strong>Solda Industrial</strong>
+                <p>Técnicas de soldagem para aplicações industriais.</p>
+              </div>
+            </div>
+            <div class="course-item">
+              <span class="course-icon">🏍️</span>
+              <div>
+                <strong>Mecânica de Motos</strong>
+                <p>Manutenção e reparo de motocicletas.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Idiomas -->
+        <div class="formation-block">
+          <h3 class="block-title"><span class="block-icon">🌐</span> Idiomas</h3>
+          <div class="lang-list">
+            <div class="lang-item">
+              <div class="lang-info">
+                <span>🇧🇷 Português</span>
+                <span class="lang-level">Nativo</span>
+              </div>
+              <div class="lang-bar"><div class="lang-fill" style="width:100%"></div></div>
+            </div>
+            <div class="lang-item">
+              <div class="lang-info">
+                <span>🇺🇸 Inglês</span>
+                <span class="lang-level">Nativo</span>
+              </div>
+              <div class="lang-bar"><div class="lang-fill" style="width:100%"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO 3 — PORTFÓLIO
+       ============================================================ -->
+  <section id="portfolio" aria-label="Portfólio">
+    <div class="section-container">
+      <div class="section-label">03</div>
+      <h2 class="section-title">Portfólio</h2>
+      <p class="section-subtitle">Projetos e trabalhos realizados ao longo da jornada.</p>
+
+      <div class="portfolio-grid">
+
+        <!-- Card 1 -->
+        <div class="portfolio-card">
+          <div class="card-header card-color-1">
+            <span class="card-emoji">🌱</span>
+          </div>
+          <div class="card-body">
+            <h4>Extensionista Plante Mais</h4>
+            <p>Atuação em projeto de extensão rural voltado ao desenvolvimento sustentável e ao meio ambiente.</p>
+            <span class="card-tag">
+            <a href="#" class="card-link" aria-label="Ver projeto Plante Mais (em breve)">UP</a>
+          </div>
+        </div>
+
+        <!-- Card 2 — placeholder -->
+        <div class="portfolio-card">
+          <div class="card-header card-color-2">
+            <span class="card-emoji">⚙️</span>
+          </div>
+          <div class="card-body">
+            <h4>Projetos de Solda</h4>
+            <p>Trabalhos e projetos desenvolvidos durante formação em solda industrial.</p>
+            
+            <a href="#" class="card-link" aria-label="Ver projetos de solda (em breve)">UP</a>
+          </div>
+        </div>
+
+        <!-- Card 3 — placeholder -->
+        <div class="portfolio-card">
+          <div class="card-header card-color-3">
+            <span class="card-emoji">🏍️</span>
+          </div>
+          <div class="card-body">
+            <h4>Mecânica de Motos</h4>
+            <p>Serviços e manutenções realizados na área de mecânica automotiva.</p>
+            <span class="card-tag">
+            <a href="#" class="card-link" aria-label="Ver projetos de mecânica (em breve)">UP</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO 4 — CONTATO
+       ============================================================ -->
+  <section id="contato" aria-label="Contato">
+    <div class="section-container">
+      <div class="section-label">04</div>
+      <h2 class="section-title">Contato</h2>
+      <p class="section-subtitle">Quer falar comigo? Preencha o formulário abaixo!</p>
+
+      <!-- Info de contato -->
+      <div class="contact-info">
+        <span>📧 <a href="mailto:Fernando.mar10@hotmail.com">Fernando.mar10@hotmail.com</a></span>
+      </div>
+
+      <!-- Formulário de contato com validação JS -->
+      <div class="contact-form-wrapper">
+        <div id="contact-form">
+
+          <div class="form-group">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" autocomplete="name" />
+            <span class="error-msg" id="erro-nome"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" autocomplete="email" />
+            <span class="error-msg" id="erro-email"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..."></textarea>
+            <span class="error-msg" id="erro-mensagem"></span>
+          </div>
+
+          <button type="button" id="btn-enviar" class="btn-submit">Enviar Mensagem</button>
+        </div>
+
+        <!-- Modal de confirmação (oculto por padrão) -->
+        <div id="modal-sucesso" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-titulo">
+          <div class="modal-box">
+            <div class="modal-icon">✅</div>
+            <h3 id="modal-titulo">Mensagem enviada!</h3>
+            <p>Obrigado pelo contato, <strong id="modal-nome"></strong>!<br />
+              Responderei em breve no e-mail informado.</p>
+            <button id="btn-fechar-modal" class="btn-modal">Fechar</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       RODAPÉ
+       ============================================================ -->
+  <footer id="footer">
+    <p>© 2025 <strong>Fernando Ott Wolinger Marcondes</strong>. Todos os direitos reservados.</p>
+    <p class="footer-sub">Desenvolvido com HTML5 · CSS3 · JavaScript</p>
+  </footer>
+
+  <!-- Script principal -->
+  <script src="script.js"></script>
+</body>
+</html>
+
